@@ -1,4 +1,3 @@
-# touch-weixin
 
 基于 `uni-app + Vue 3 + Vite` 的微信小程序项目模板。
 
